@@ -1,4 +1,3 @@
-
 # Using docker deploy Ror to AWS EC2 instance
 
 ## Introduction
@@ -9,15 +8,15 @@ Here are the public DNS which is connected to website:
 
 1.
 
-[http://ec2-54-237-166-237.compute-1.amazonaws.com:3000/user/index](http://ec2-54-237-166-237.compute-1.amazonaws.com:3000/user/index)
+[http://ec2-54-237-166-237.compute-1.amazonaws.com:3000/users/index](http://ec2-54-237-166-237.compute-1.amazonaws.com:3000/users/index)
 
-[http://ec2-54-237-166-237.compute-1.amazonaws.com:3000/photo/index?id=1](http://ec2-54-237-166-237.compute-1.amazonaws.com:3000/photo/index?id=1)
+[http://ec2-54-237-166-237.compute-1.amazonaws.com:3000/photos/index/1](http://ec2-54-237-166-237.compute-1.amazonaws.com:3000/photos/index/1)
 
 2.
 
-[http://54.237.166.237:3000/user/index](http://54.237.166.237:3000/user/index)
+[http://54.237.166.237:3000/users/index](http://54.237.166.237:3000/users/index)
 
-[http://54.237.166.237:3000/photo/index?id=1](http://54.237.166.237:3000/photo/index?id=1)
+[http://54.237.166.237:3000/photos/index/1](http://54.237.166.237:3000/photos/index/1)
 
 ### Instance Setup
 
@@ -212,3 +211,13 @@ Associate address:
 Check sucees or not:
 
 ![截屏2020-09-19 下午10.27.49](https://tva1.sinaimg.cn/large/007S8ZIlgy1gix1wg0om5j31jr0u0awv.jpg)
+
+Success.
+
+## DISCUSS EC2 (Amazon's IaaS option) for our RoR project versus using ElasticBeanstalk (Amazon's PaaS opton)
+
+Both of them can help us deploy our application to the server. But they are different.
+
+EC2 is Amazon service that allows us to create server. We pay by the hour and we can stop it any time. On EC2 , we can configure kinds of environments by ourselves. 
+
+Elastic Beanstalk is one layer of abstraction away from the EC2 layer. Elastic Beanstalk will setup an "environment" for us that can contain a number of EC2 instances. Developers can just simply upload their application, and Elastic Beanstalk will handle the implement automatically. We can use Elastic Beanstalk when we need to focus on the website and reduce some system operations.

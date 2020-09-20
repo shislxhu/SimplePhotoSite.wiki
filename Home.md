@@ -1,4 +1,3 @@
-[TOC]
 
 # Using docker deploy Ror to AWS EC2 instance
 

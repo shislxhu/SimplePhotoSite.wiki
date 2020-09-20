@@ -1,4 +1,4 @@
-# Using docker deploy Ror to AWS EC2 instance
+# Using docker deploy RoR to AWS EC2 instance
 
 ## Introduction
 
